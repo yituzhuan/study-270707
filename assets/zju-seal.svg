@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+  <title id="title">浙江大学校徽视觉标识</title>
+  <desc id="desc">用于页面展示的浙江大学校徽视觉章，非官方矢量源文件。</desc>
+  <circle cx="110" cy="110" r="104" fill="#005bac"/>
+  <circle cx="110" cy="110" r="88" fill="none" stroke="#fff" stroke-width="7"/>
+  <circle cx="110" cy="110" r="59" fill="#fff"/>
+  <text x="110" y="51" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="20" font-weight="700">ZHEJIANG UNIVERSITY</text>
+  <text x="110" y="122" text-anchor="middle" fill="#005bac" font-family="'Microsoft YaHei', Arial, sans-serif" font-size="31" font-weight="800">浙江大学</text>
+  <text x="110" y="153" text-anchor="middle" fill="#005bac" font-family="'Microsoft YaHei', Arial, sans-serif" font-size="18" font-weight="700">求是创新</text>
+  <text x="110" y="195" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="700">1897</text>
+</svg>
