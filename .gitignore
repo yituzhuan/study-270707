@@ -36,3 +36,8 @@ coverage/
 tmp/
 temp/
 *.tmp
+
+# Local GitHub CLI installer files
+gh-cli/
+gh_*.msi
+gh_*.zip
